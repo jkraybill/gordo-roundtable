@@ -10,7 +10,7 @@
 import type { Reviewer } from "./types.js";
 import { buildAdvisorySystemPrompt } from "./advisory/prompts.js";
 
-export type TierName = "sm" | "med" | "lg" | "xl" | "max";
+export type TierName = "sm" | "med" | "frugal" | "lg" | "xl" | "max";
 
 interface ModelDef {
   id: string;
@@ -53,6 +53,23 @@ const LIST_B: ModelDef[] = [
   { id: "kimi-k3", openrouter: "moonshotai/kimi-k3", cost_per_m: 3.00 },
   { id: "kimi-k2.6", openrouter: "moonshotai/kimi-k2.6", cost_per_m: 0.65 },
   { id: "llama-4-maverick", openrouter: "meta-llama/llama-4-maverick", cost_per_m: 0.50 },
+];
+
+// Frugal — one cheap reasoning model per family (S273 workshop, JK: "a bunch of diversity and solid
+// reasoning at a cheap price", about $0.50 at most for a ~12k-token brief). Prices are $/M input / output
+// from openrouter.ai/api/v1/models on 2026-12-13; cost_per_m is the output price, the one that dominates
+// a reviewer's bill. Deterministic: every family every time, so two runs are comparable.
+// Meta's muse-spark is left out on purpose: its provider trains on prompts.
+const LIST_FRUGAL: ModelDef[] = [
+  { id: "deepseek-v4.1-flash", openrouter: "deepseek/deepseek-v4.1-flash", cost_per_m: 0.20 },   // 0.05 / 0.20
+  { id: "glm-5.3-flash", openrouter: "z-ai/glm-5.3-flash", cost_per_m: 0.24 },                   // 0.074 / 0.24
+  { id: "claude-haiku-5.5", openrouter: "anthropic/claude-haiku-5.5", cost_per_m: 0.50 },        // 0.10 / 0.50
+  { id: "gpt-6-luna", openrouter: "openai/gpt-6-luna", cost_per_m: 0.50 },                       // 0.10 / 0.50
+  { id: "qwen3.7-plus", openrouter: "qwen/qwen3.7-plus", cost_per_m: 0.88 },                     // 0.22 / 0.88
+  { id: "minimax-m3.1-flash", openrouter: "minimax/minimax-m3.1-flash", cost_per_m: 0.60 },      // 0.15 / 0.60
+  { id: "mistral-small-2603", openrouter: "mistralai/mistral-small-2603", cost_per_m: 0.60 },    // 0.15 / 0.60
+  { id: "gemini-3.5-flash-lite", openrouter: "google/gemini-3.5-flash-lite", cost_per_m: 2.50 }, // 0.30 / 2.50
+  { id: "kimi-k2.6", openrouter: "moonshotai/kimi-k2.6", cost_per_m: 3.41 },                     // 0.65 / 3.41
 ];
 
 // List C — Fast/Cheap (BC = high, cost < $1/M)
@@ -123,6 +140,14 @@ export function composeTier(tier: TierName): TierConfig {
       };
     }
 
+    case "frugal": {
+      return {
+        name: "frugal",
+        description: "Frugal panel — 9 families, cheap reasoning models, diversity over depth",
+        reviewers: LIST_FRUGAL.map(m => modelToReviewer(m, undefined)),
+        estimated_cost: "$0.05-0.50",
+      };
+    }
     case "med": {
       // Random 3 from List B
       const models = sample(LIST_B, 3);
@@ -193,7 +218,7 @@ export function tierDescription(tier: TierName): string {
   return `${tier}: ${config.description} [${models}] — est. ${config.estimated_cost}`;
 }
 
-export const ALL_TIERS: TierName[] = ["sm", "med", "lg", "xl", "max"];
+export const ALL_TIERS: TierName[] = ["sm", "med", "frugal", "lg", "xl", "max"];
 
 /**
  * Get consensus-eligible models per spec §2.1.

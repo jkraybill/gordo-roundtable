@@ -93,6 +93,18 @@ describe("composeTier", () => {
     });
   });
 
+  describe("tier frugal", () => {
+    it("seats one cheap model from each of nine families, the same every run", () => {
+      const a = composeTier("frugal");
+      const b = composeTier("frugal");
+      expect(a.reviewers).toHaveLength(9);
+      expect(a.reviewers.map(r => r.id)).toEqual(b.reviewers.map(r => r.id));
+      const families = new Set(a.reviewers.map(r => r.model.split("/")[0]));
+      expect(families.size).toBe(9);
+      expect(a.reviewers.every(r => r.max_tokens === undefined)).toBe(true);
+    });
+  });
+
   describe("tier xl", () => {
     it("returns 5 models: 2 from List A + 3 frontier-weighted from List B", () => {
       const tier = composeTier("xl");
@@ -195,6 +207,6 @@ describe("tierDescription", () => {
 
 describe("ALL_TIERS", () => {
   it("contains exactly 5 tiers in order", () => {
-    expect(ALL_TIERS).toEqual(["sm", "med", "lg", "xl", "max"]);
+    expect(ALL_TIERS).toEqual(["sm", "med", "frugal", "lg", "xl", "max"]);
   });
 });

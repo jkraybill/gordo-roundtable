@@ -52,7 +52,7 @@ program
   .command("run")
   .requiredOption("--brief <path>", "path to brief markdown file")
   .option("--manifest <path>", "path to roundtable manifest YAML (or use --tier)")
-  .option("--tier <name>", "use tier-based composition: sm, med, lg, xl, max (default: med)")
+  .option("--tier <name>", "use tier-based composition: sm, med, frugal, lg, xl, max (default: med)")
   .option("--round <n>", "round number; default inferred from brief filename")
   .option(
     "--reviewer <id>",
