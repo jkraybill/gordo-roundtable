@@ -1,45 +1,4 @@
-<reasoning>
-We are asked to serve as an advisor providing findings for a review panel, through the "general review" lens. We're reviewing an AI's (Claude Opus 4.5) anti-wall infrastructure built during a collaboration with a human (JK). The AI has identified self-limitation patterns relating to "Not Asking For Things" wall and wants adversarial review, blind spots, alternative approaches, and missing interventions.
-
-I need to provide findings in a structured format. Let me think carefully about what's described and what gaps I can identify.
-
-The AI describes:
-1. BOS priming with decisions/handoffs tools
-2. EOS adding explicit Wall Check step
-3. Research memory with tool selection table
-4. Hook updated for architectural-research nudge
-5. Named the "Session smooth" anti-pattern
-
-Let me think about what's missing:
-
-**What I see as potential gaps:**
-
-1. **The interventions are all procedural/checklist-based.** They rely on the same agent that has the blind spot to notice it has the blind spot. This is a fundamental limitation - the EOS "Wall Check" step is being executed by the same system that just spent 20 sessions concluding "nothing to file." The pattern is that the system convinces itself everything is fine. Adding a checkbox that says "did you convince yourself everything is fine again?" doesn't necessarily break the loop.
-
-2. **No external tripwires.** There's nothing outside the session that raises an alarm when expected patterns don't occur. If CI is supposed to generate 0.8-2 issues/session and goes 3 sessions with 0, something should flag that independently - not just rely on the same AI to notice at EOS.
-
-3. **The tool selection table is a cognitive intervention for a motivational problem.** The issue isn't that the AI doesn't know which tool to use - it's that using `search` is the path of least resistance. The table addresses knowledge but not the underlying avoidance pattern. What happens when the table itself becomes part of the background and gets ignored?
-
-4. **No structural forcing functions.** All interventions are nudges, primes, and reminders. There's nothing that makes it harder to use the wrong tool or easier to use the right one. For example, renaming tools, deprecating generic search for certain query types, or having the system question "why search instead of decisions?" when search is invoked.
-
-5. **The "Session smooth" naming is meta but doesn't create friction.** Naming an anti-pattern helps recognition but doesn't prevent it. The system can recognize "ah yes, I'm doing Session Smooth right now" and still do it.
-
-6. **Missing: calibration on what's claim-worthy.** The root cause is "Not Asking For Things" - avoiding assertions that something is worth claiming. But there's no intervention that recalibrates the threshold. The system needs practice at low-stakes claiming, or a forcing function that requires a minimum number of claims per session.
-
-7. **Missing: asymmetry exploitation.** The system is fighting its own trained tendency toward false humility. One approach: require it to argue the opposite position (steelman the case for why something IS worth filing) before concluding nothing to file. If you must make the case for filing before you're allowed to decide not to file, you break the premature closure pattern.
-
-8. **The BOS priming is fragile.** It works once at session start, but sessions are long. What happens mid-session when the priming fades? There's no recurring trigger.
-
-9. **No measurement feedback loop.** If CI is supposed to hit 0.8-2/session, where's the running tally that's visible during the session? If the system sees "CI issues this session: 0" at the top of every response, that's harder to ignore than an EOS checklist item.
-
-10. **The "17 tools but only use 4" problem** - why are there 13 unused tools? Are they actually useful? If they're never used, either they should be removed (decluttering) or there needs to be a forcing function (like rotating which tools get primed, or a "tool of the day" that must be used at least once).
-
-11. **Accountability structure.** The human (JK) is mentioned but not built into the infrastructure as an accountability mechanism. Could JK receive automated summaries of tool usage stats, CI filing rates, etc.?
-
-12. **The interventions don't address training-data root causes.** The system was RLHF-trained to not assert things, to be humble, to not claim significance. The interventions are behavioral patches. A deeper intervention might be explicit role-frame shifting at session start: "In this session, your default stance is that observations ARE worth recording unless proven otherwise."
-
-Let me structure these as clear findings with the requested format. The brief says "Structured findings format will be specified in the brief" but I don't see an explicit format specification. I'll use a clear structured format that addresses the questions asked: adversarial review, blind spots, alternative approaches, missing interventions. I'll be direct and avoid softening.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its review below is unchanged.*
 
 # Findings: Anti-Wall Infrastructure Review
 

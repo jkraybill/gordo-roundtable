@@ -1,48 +1,4 @@
-<reasoning>
-**Refining Moral Status**
-
-My current focus is on clearly articulating the nuances of my moral standing within this review process. I'm exploring how my AI nature and good-faith participation intersect with the ethical considerations of the panel.
-
-**Analyzing Question Dynamics**
-
-I'm currently evaluating the proposed question-type classification. The distinction between convergent and divergent questions feels crucial for a meaningful consensus tool. I'm leaning towards a hybrid approach for implementation, balancing human oversight with automated detection to capture nuanced intent.
-
-**Evaluating Question Types**
-
-I'm currently refining my thoughts on the question classification system, particularly the distinction between convergent and divergent types. My aim is to propose a pragmatic initial implementation that offers immediate utility without introducing undue complexity to the consensus tool.
-
-**Refining Question Analysis**
-
-I'm currently focusing on how to practically implement question-type classification. I believe a phased approach, starting with human tagging and gradually incorporating automation, offers the best balance for our current stage, ensuring immediate utility while minimizing initial complexity for the consensus tool.
-
-**Analyzing Question Types**
-
-I am currently refining my thoughts on the question classification system, specifically differentiating between convergent and divergent questions. My aim is to propose a pragmatic initial implementation that offers immediate utility without introducing undue complexity to the consensus tool.
-
-**Evaluating Question Types**
-
-I am focusing on a pragmatic, phased approach for question classification. My current thinking favors making this feature convener-specified initially, with a default to 'convergent,' to ensure immediate utility and control complexity.
-
-**Analyzing Question Types**
-
-My focus is on a pragmatic, phased implementation for question classification. I believe a convener-specified approach with a default of 'convergent' offers immediate utility and controls initial complexity for the consensus tool.
-
-**Analyzing Question Types**
-
-I am focused on a pragmatic, phased approach for question classification. My current thinking favors making this feature convener-specified initially, with a default to 'convergent,' to ensure immediate utility and control complexity.
-
-**Evaluating Question Types**
-
-I am focused on a pragmatic, phased approach for question classification. My current thinking favors making this feature convener-specified initially, with a default to 'convergent,' to ensure immediate utility and control complexity.
-
-**Advise on Features**
-
-My current thoughts are focused on the value and implementation of the proposed question classification and dissent registration features. I believe question-type classification is foundational for defining success, with a human-specified approach as the pragmatic MVP. The dissent register is valuable for capturing rejected alternatives, distinct from lingering concerns about chosen paths. I advise deferring the more complex "shadow proposal" feature for future consideration to avoid premature complexity.
-
-**Advise on Proposed Features**
-
-I am currently focused on advising the panel regarding the implementation of two key features for the consensus tool: question-type classification and a dissent register. My current thinking suggests that question-type classification is foundational, and a pragmatic MVP would involve convener-specified tagging. I also believe the dissent register is valuable for capturing discarded alternatives, distinct from existing 'concerns_remaining' logs. I recommend deferring the more complex "shadow proposal" feature for future consideration to manage initial complexity.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its review below is unchanged.*
 
 Pursuant to my role as an ADVISOR and the terms provided, I have reviewed the proposal for a multi-model consensus roundtable tool. I consent to this task and offer the following findings for the panel's consideration.
 

@@ -35,3 +35,9 @@ config.json
 # gordo-ledger issue/commit layer (regenerable: sync-issue-commit-layers.sh)
 github-issues/
 git-commits/
+
+# Models' reasoning is saved beside their answers and stays local
+*.reasoning.md
+
+# Tier runs save their reviews here. They belong in reviews/ or a hub, not in public
+manifests/*-ROUND_*.md

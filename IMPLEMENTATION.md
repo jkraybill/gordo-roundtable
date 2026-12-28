@@ -105,15 +105,9 @@ reviews/<record-id>/<reviewer-id>-ROUND_<N>.md
 ```
 
 **File contents:**
-- Raw model output, verbatim. If provider exposes `reasoning_details` (DeepSeek-R1, Claude reasoning, Gemini-3-thinking, Kimi-K2-thinking), runner writes:
-  ```
-  <reasoning>
-  <full reasoning trace>
-  </reasoning>
-
-  <final answer text>
-  ```
-- If reasoning not exposed (e.g., OpenAI o-series default), only final answer written.
+- The model's answer, verbatim, and nothing else.
+- If the provider returns reasoning, it goes in its own file beside the answer, `<reviewer-id>-ROUND_<N>.reasoning.md`, which `.gitignore` covers. An empty answer file with a reasoning file beside it means the model spent its whole budget thinking.
+- Don't publish a model's reasoning without asking about the reasoning. A yes to being quoted doesn't cover it. Until December 29, 2026 the two shared one file, and we published some that way by mistake.
 - No runner-added front-matter / headers / footers (preserves receipt-signing surface integrity).
 
 **Existing files preserved:** runner refuses to overwrite an existing `<reviewer-id>-ROUND_<N>.md` unless `--overwrite` flag passed. Default safety prevents accidental round-1 clobbering.

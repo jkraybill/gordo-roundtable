@@ -1,32 +1,4 @@
-<reasoning>
-**Clarifying structured findings**
-
-I need to produce findings in a structured format as advised, but the user didn’t provide a specific template. They asked how to help with questions 1-4, so I'll aim for concise bullet points with clear headers for each question. 
-
-I’ll make sure to respect the constraint about not disclosing the model identity and stick to a general review lens. I'll address design options, failure modes, and any missing module boundaries while keeping formatting simple.**Analyzing tradeoffs**
-
-I should discuss the tradeoffs of three approaches. 
-
-For A) Caller selection, the pros include simplicity and accountability, but human error and social pressure to select the easiest option can be drawbacks. 
-
-B) Auto-calibration has consistent application and scalability as benefits, but risks misclassification and depends heavily on metadata quality. 
-
-C) A hybrid, combining auto-calibration with an override, offers balance but requires careful guardrails and logging. I propose using dynamic checks and "soft interstitials" for context-sensitive questions to ensure proper escalation without overwhelming details upfront.**Identifying misuse patterns**
-
-I can suggest some misuse patterns like "scope creep," where a low-stakes question turns into a high-stakes one during a conversation. Automated aggregators might lump sensitive content together, creating illusions of non-binding agreements that become binding. There’s also the issue of changing context across sessions and model illusions. 
-
-To address this, I suggest standardizing at the system layer to prevent model performativity. A neutral UI might help, supplemented by minimal non-priming notes when needed, alongside deferring to a "capabilities card" for disclaimers.**Addressing missing module boundaries**
-
-I need to address several missing module boundaries. First, we should consider adding a "Scope and audience" module and details on "Data handling & logging transparency." We should also include "Attribution and externalization" for publication/export, and establish "Epistemic status/uncertainty norms" that ask users to flag uncertainty. 
-
-Next, there's a need for "Conflict-of-interest/bias disclosure," especially for models with commercial ties. Safety-critical domains, like medical or legal fields, need specific policies. We can propose "stake detection heuristics" with tags and classifiers, and provide metrics to keep false-negative rates low for any harmful content.**Designing preamble modules**
-
-We can propose that preamble modules should be either unconditional or conditional, focusing on minimizing contamination by keeping the preamble brief in model input. Governance should lean more towards the runner and UI rather than the model prompt. 
-
-For consensus, keeping core modules identical ensures consistent behavior. I suggest using A/B testing to monitor contamination and response quality, while implementing a separate trust boundary for untrusted callers to default to auto-escalation. 
-
-Additionally, we should introduce modules for various categories to address specific needs, ensuring the structure remains concise and focused on guidance.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its review below is unchanged.*
 
 Findings (general review lens)
 

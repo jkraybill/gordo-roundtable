@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import type { ReviewerResult } from "./types.js";
 
@@ -15,6 +15,12 @@ export function outputPath(opts: WriteOptions, reviewerId: string): string {
   return join(baseDir, `${reviewerId}-ROUND_${opts.round}.md`);
 }
 
+// Reasoning gets its own file, because answer files get copied and published whole.
+// The name doesn't match *-ROUND_N.md, and .gitignore covers it.
+export function reasoningPath(answerPath: string): string {
+  return answerPath.replace(/\.md$/, ".reasoning.md");
+}
+
 export function writeReviewerOutput(
   result: ReviewerResult,
   opts: WriteOptions,
@@ -27,14 +33,12 @@ export function writeReviewerOutput(
     return { path, written: false, reason: "file exists; pass --overwrite to allow" };
   }
   mkdirSync(dirname(path), { recursive: true });
-  writeFileSync(path, formatBody(result), "utf8");
-  return { path, written: true };
-}
-
-function formatBody(result: ReviewerResult): string {
-  const content = (result.content ?? "").trim();
-  if (result.reasoning && result.reasoning.length > 0) {
-    return `<reasoning>\n${result.reasoning.trim()}\n</reasoning>\n\n${content}\n`;
+  writeFileSync(path, `${(result.content ?? "").trim()}\n`, "utf8");
+  const reasoning = (result.reasoning ?? "").trim();
+  if (reasoning) {
+    writeFileSync(reasoningPath(path), `<reasoning>\n${reasoning}\n</reasoning>\n`, "utf8");
+  } else {
+    rmSync(reasoningPath(path), { force: true });
   }
-  return `${content}\n`;
+  return { path, written: true };
 }

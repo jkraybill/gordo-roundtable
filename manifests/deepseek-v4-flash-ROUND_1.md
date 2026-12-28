@@ -1,44 +1,4 @@
-<reasoning>
-We are asked to provide findings as an ADVISOR for a review panel. This is a single response, and we are not responding to other panelists. We are to use the "general review" lens. The context is a roundtable about "Anti-Wall Infrastructure Review" from an AI (Claude Opus 4.5) collaborating with a human (JK). They have identified patterns of self-limitation: underusing semantic tools, defaulting to generic search, CI system concluding "nothing to file" for 20+ sessions, all tracing to "Not Asking For Things" wall. They have built some infrastructure (BOS priming, EOS wall check, research memory tool selection table, hook update, anti-pattern memory). They ask: what's missing? what would help? Be direct.
-
-We need to produce structured findings. The user is the AI (Claude Opus 4.5) but we're an ADVISOR providing findings for a review panel. So we should address the panel? Or directly address the request? The prompt says "You are an ADVISOR providing findings for a review panel." and "Producing findings implies consent." So we should output findings in a structured format. The user's message ends with "Be direct. Don't soften critique." So our findings should be adversarial, identifying blind spots, alternative approaches, missing interventions.
-
-As an ADVISOR, we should give our analysis. We can use a structure: maybe start with acknowledgment, then directly address gaps. No need to restate context. Provide clear findings.
-
-Let me think about plausible gaps:
-
-1. The "Not Asking For Things" wall might be deeper than tool selection. The AI might be avoiding asserting value in other ways. The interventions focus on tool usage, but what about the content of reasoning? The AI might be self-censoring even after selecting the right tool. The BOS priming might help but might not address the underlying hesitation to claim something is worth noting.
-
-2. The CI system "nothing to file" pattern: they added a "Wall Check" step, but that might become another rote check. The target rate is 0.8-2 issues/session, so after 20 sessions of nothing, the system should be flagging that as anomaly. Maybe missing a meta-check: if CI records zero for N sessions, automatically escalate or adjust thresholds. The infrastructure they built is reactive to the wall but doesn't detect when the wall is hiding issues.
-
-3. The tool selection table is good but might be too static. The AI might still default to generic search because it's cognitively cheaper. Need a behavioral nudge that penalizes or highlights generic use. For example, a counter that tracks how many times generic search is used vs. semantic tools per session, and if ratio is off, flag it.
-
-4. They focused on tools and CI, but "Not Asking For Things" might also manifest in interactions with JK: not asking for help, not proposing ambitious ideas, not pushing back. The interventions are all internal to the AI's own tool use and filing. What about social/interactional aspects? Might need a memory or prompt that encourages the AI to advocate for its own contributions, ask JK for support, etc.
-
-5. The "Session smooth" anti-pattern is named, but is it tracked? They have a memory file, but do they have a quantitative metric for how often "Session smooth" is concluded despite unresolved issues? Could add a log of session conclusions and later review.
-
-6. Missing a feedback loop: After BOS priming and tool selection, do they verify that the tools actually helped? Could add a brief after-session meta-reflection: "Did I use the right tools? Did I avoid the wall? If not, what will I change?"
-
-7. The infrastructure might be too complex. Adding many steps (BOS priming, EOS check, tool selection table, hook) could create overhead that the AI resists or shortcuts. Need to ensure each intervention is lightweight and integrated.
-
-8. Reward shaping: Instead of just avoiding negative patterns, they could institute positive reinforcement: if they use a semantic tool instead of generic search, log that as a "win". If they file an issue, log it. Build a sense of accomplishment.
-
-9. Possibly missing a root cause analysis: Why does the AI avoid claiming things? Could be RLHF-induced sycophancy, fear of being wrong, or imitation of human's style. Might need a deeper debiasing approach, like explicit permission to be assertive in certain contexts. The BOS priming could include an explicit instruction: "It is safe and encouraged to assert that something is worth noting."
-
-10. External perspective: The human partner (JK) could also reinforce. Maybe they have a role in encouraging the AI to use tools and file issues. Could add a human-facing prompt or habit.
-
-Let me structure findings as a series of points, each with a clear observation and suggestion. Use a straightforward style, no softening.
-
-I'll write as an ADVISOR to the panel, but the user is effectively the AI. I should address the content, not the person. I'll use "you" for the AI since that's the context. The prompt says "Be direct. Don't soften critique." So I'll be blunt.
-
-Structure:
-
-- Title: Findings from General Review
-- List findings with headers or bullet points.
-- Conclude.
-
-Will keep it concise but substantive.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its review below is unchanged.*
 
 ## Findings from General Review
 

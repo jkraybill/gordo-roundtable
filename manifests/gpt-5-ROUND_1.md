@@ -1,32 +1,4 @@
-<reasoning>
-**Evaluating game tweaks**
-
-I’m suggesting some actionable tweaks for improving the gameplay experience. This includes adjusting the variety of training minigames and the number of times they occur per season, as well as considering dynamic events and AI ghost variety. 
-
-There could be a danger of Lamarckian training causing runaway meta. Also, addressing the system cooldown, revealing info upon retirement for better planning, and potentially offering fast simulation or skip options for early races to avoid grindiness.  Adding elements like "whispers" for hints or micro-progression could enhance player engagement.**Assessing track network complexities**
-
-I’m considering the implications of a track network with 31 tracks and residency requirements. It sounds interesting, but managing one active horse could get cumbersome since breeding demands co-residency. This friction could make it a challenging puzzle, yet potentially too punishing because of the four lifetime breedings. 
-
-I’m proposing ideas like a "shuttle season" or a "stud travel pass" for flexibility. Looking at championship qualifications, gating could be tricky due to RNG factors, so wildcard invites or qualifying heats might help. Lastly, even with a single active horse, allowing concurrent management could enhance player experience.**Optimizing gameplay pacing**
-
-I'm thinking about the arcade feel of having under 60-second minigames plus races between 2-5 minutes, translating to around 3-6 minutes per loop. That’s potentially long when multiplied by 20 for each horse, which feels lengthy for cabinet play. 
-
-There’s a possibility that players would expect save options on MisterCade, or maybe coin-op “credit” gating could be involved. To enhance pacing, I’ll consider options like quick races, sim races, skip to the last 600m, or even autopilot segments for a smoother experience, especially in the early game.**Exploring breeding strategy**
-
-I’m considering the depth of the breeding strategy involving a 3-allele system and different-slot constraints. With four breedings per lifetime and track names locked, it can get complex. There’s a risk that the "breed best with best" approach, combined with track gating, might overshadow unique names. 
-
-To enhance variety, I’m proposing ideas like synergistic “complementary traits” or cross-compatibility with Temperament. Training’s Lamarckian aspect could lead to "minmaxing," so implementing diminishing returns or "genetic stability" might help. For feeding, including hidden preferences and star levels is interesting, but I suggest adding biases that give starting guesses or a stable cookbook to build knowledge across families.**Refining racing mechanics and features**
-
-I’m analyzing the racing mechanics with real-time control options and needing to ensure readability for players. It’s good to have varied racing strategies, like different ghost AI archetypes and specific track biases. 
-
-The lengths of progression feel potentially long, so I’m considering milestone accelerators or early retirements to encourage progression. The name genetics system could enhance community engagement, but I’m wary of it overshadowing traditional breeding. 
-
-I think adding missing features, like rival systems and dynamic events, could deepen gameplay and enhance the arcade feel, while ensuring sessions stay engaging and manageable.**Developing a structured breeding strategy**
-
-I'm reflecting on the breeding strategy depth. It seems we could end up with a "best with best" mentality if we focus too much on chasing names. Adding complementary cross bonuses, like outcrossing thresholds or temperament compatibility, could enhance strategy. 
-
-We might need to consider a timeline with four lifetime breedings, which can feel restrictive—perhaps five could be more balanced, or allow extra breedings via Hall of Fame tokens. Also, integrating elements from other games can enrich the player experience. Including robust ghost diversity and careful UI suggestions will be essential for clarity.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its review below is unchanged.*
 
 Consent: I consent to provide findings under the stated terms.
 

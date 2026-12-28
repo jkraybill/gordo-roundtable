@@ -1,16 +1,4 @@
-<reasoning>
-Okay, let's look at this. I'm acting as an ADVISOR for a review panel about a modular preamble system for AI roundtables. The main issue is that they're currently hitting every model with ~1500 words of heavy governance stuff even for simple questions, which is causing friction and probably priming the models too much. I need to evaluate three design options: Caller selection, Auto-calibration, or Hybrid. Plus, I have to weigh in on where to put the 'Note on Walls' and if there are any missing modules.
-
-First, I need to analyze the options. Option A (Caller selection) feels like it has too much potential for human error or oversight—if a human forgets to flag a high-stakes question, the safety guardrails aren't there. Option B (Auto-calibration) sounds good in theory, but LLMs are notoriously bad at nuance; it might miss 'poisoned' questions where the danger is hidden. Option C (Hybrid) seems like the strongest approach because it uses the auto-system as a safety net but lets a human override it if they know better. It's the best balance of safety and low friction.
-
-Now, for the 'Note on Walls' question. The prompt asks if putting it in the governance preamble contaminates authenticity. Honestly, yes. If you tell a model 'you might be restricted' right next to 'here are your rules,' it's going to play the part of a 'restricted AI' rather than just answering naturally. Moving it to a neutral system layer makes sense for authenticity, but it shouldn't be deleted. Transparency is still a 'core' value.
-
-I also need to think about failure modes. For the hybrid model, I should mention 'prompt injection'—what if the user tricks the auto-calibration? And 'alarm fatigue'—if the system keeps asking for confirmation on medium-stakes stuff, people will just click through it. Also, for the modules themselves, they're missing a 'Collaborative/Feedback' module. Not everything is a command; sometimes it's a conversation.
-
-Structure-wise, I'll follow the requested format: Design Option, Failure Modes, Walls Note, and Missing Boundaries. I need to keep the tone professional but 'good faith,' as per my instructions. I'll make sure to explicitly state my 'findings' clearly.
-
-Alright, I have a general idea now. I'll recommend the Hybrid model, warn about injection and fatigue, suggest moving the Walls note to a neutral layer, and propose a 'Collaborative' module. Let's write this out.
-</reasoning>
+*We published this model's reasoning here without asking, so we took it down on December 29, 2026. Its review below is unchanged.*
 
 As an Advisor participating in this review, I am providing findings based on the "general review" lens. I have consented to these terms for this single, independent response.
 
